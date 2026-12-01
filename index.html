@@ -73,7 +73,7 @@ der Familienname, -n|nama keluarga / marga
 buchstabieren|mengeja|hat buchstabiert|buchstabierte
 sein, er ist|adalah / berada|ist gewesen|war
 wohnen|tinggal|hat gewohnt|wohnte
-in (Ich wohne in …)|di
+in (Ich wohne in …)|di / di dalam (Saya tinggal di …)
 die Stadt, ¨e|kota
 wie (Wie heißt du?)|bagaimana
 wer (Wer bist du?)|siapa
@@ -88,7 +88,7 @@ Deutschland|Jerman
 die Schweiz|Swiss
 das Land, ¨er|negara
 kommen|datang / berasal|ist gekommen|kam
-aus (Er kommt aus Spanien.)|dari
+aus (Er kommt aus Spanien.)|dari / asal (Dia berasal dari Spanyol)
 die Sprache, -n|bahasa
 lernen|belajar|hat gelernt|lernte
 sprechen, er spricht|berbicara|hat gesprochen|sprach
@@ -171,9 +171,9 @@ tanzen|menari|hat getanzt|tanzte
 freihaben, er hat frei|libur / tidak ada jadwal|hat frei gehabt|hatte frei
 #Pekerjaan
 arbeiten|bekerja|hat gearbeitet|arbeitete
-bei (Ich arbeite bei …)|di
+bei (Ich arbeite bei …)|di / pada / di tempat (Saya bekerja di …)
 der Beruf, -e|profesi, pekerjaan
-von|dari
+von (Was sind Sie von Beruf?)|dari / oleh / milik (Apa pekerjaan Anda?)
 Was sind Sie von Beruf?|Apa pekerjaan Anda?
 der Arzt, ¨e|dokter (laki-laki)
 die Ärztin, -nen|dokter (perempuan)
@@ -199,9 +199,298 @@ die Studentin, -nen|mahasiswi
 studieren|kuliah / belajar di universitas|hat studiert|studierte
 die Universität, -en|universitas
 das Seminar, -e|seminar
-der Taxifahrer, -|sopir taksi (laki-laki)`;
+der Taxifahrer, -|sopir taksi (laki-laki)
+das Taxi, -s|taksi
+das Auto, -s|mobil
+fahren, er fährt|mengemudi, pergi dengan kendaraan|ist gefahren|fuhr
+die Verkäuferin, -nen|penjual (perempuan)
+#Waktu & Hari
+der Abend, -e|malam
+der Nachmittag, -e|sore
+der Moment, -e|momen
+im Moment|saat ini
+die Stunde, -n|jam (satuan waktu)
+der Tag, -e|hari
+die Woche, -n|minggu
+pro Woche|per minggu
+das Wochenende, -n|akhir pekan
+der Wochentag, -e|hari kerja / hari dalam seminggu
+das Jahr, -e|tahun
+alt|tua
+Ich bin … Jahre alt.|Saya berusia … tahun.
+der Termin, -e|janji, jadwal
+morgen|besok
+nachts|pada malam hari
+meistens|biasanya, sebagian besar
+noch|masih
+Montag|Senin
+Dienstag|Selasa
+Mittwoch|Rabu
+Donnerstag|Kamis
+Freitag|Jumat
+Samstag|Sabtu
+Sonntag|Minggu
+#Formulir & Benda
+die Information, -en|informasi
+die Adresse, -n|alamat
+die Straße, -n|jalan
+die Hausnummer, -n|nomor rumah
+die Postleitzahl, -en|kode pos
+der Wohnort, -e|tempat tinggal
+das Geburtsdatum, -daten|tanggal lahir
+der Geburtsort, -e|tempat lahir
+männlich|laki-laki
+weiblich|perempuan
+das Formular, -e|formulir
+ja|ya
+nein|tidak
+die Notiz, -en|catatan
+das Beispiel, -e|contoh
+der Schlüssel, -|kunci
+das Wörterbuch, ¨er|kamus
+das Zimmer, -|kamar
+haben, er hat|mempunyai|hat gehabt|hatte
+passen|cocok|hat gepasst|passte
+suchen|mencari|hat gesucht|suchte
+#Kata Umum
+warten|menunggu|hat gewartet|wartete
+alle|semua
+hier|di sini
+gern (Ich schwimme gern.)|senang / dengan suka cita (Saya suka berenang)
+gehen|pergi|ist gegangen|ging
+Es geht so.|lumayan / biasa saja
+leider|sayang sekali
+Das geht leider nicht.|Sayangnya itu tidak bisa.
+groß|besar
+lustig|lucu, menyenangkan
+neu|baru
+super|hebat, keren
+toll|bagus, mantap
+viel|banyak
+wirklich|benar-benar
+#Tempat & Transportasi
+der Mensch, -en|manusia
+das Haus, ¨er|rumah
+das Rathaus, ¨er|balai kota
+das Konzerthaus, ¨er|gedung konser
+die Kirche, -n|gereja
+der Turm, ¨e|menara
+das Hotel, -s|hotel
+die Brücke, -n|jembatan
+der Park, -s|taman
+der Markt, ¨e|pasar
+der Bahnhof, ¨e|stasiun
+der Hafen, ¨|pelabuhan
+der See, -n|danau
+der Fluss, ¨e|sungai
+das Meer, -e|laut
+sehen, er sieht|melihat|hat gesehen|sah
+da (Da ist das Hotel.)|di sana
+Das ist …|itu adalah …
+interessant|menarik
+schön|indah, bagus
+die Station, -en|stasiun, pemberhentian
+der Ort, -e|tempat
+das Fahrrad, ¨er|sepeda
+der Bus, -se|bus
+die Straßenbahn, -en|trem
+der Zug, ¨e|kereta
+die U-Bahn, -en|kereta bawah tanah
+die S-Bahn, -en|kereta cepat (suburban)
+das Schiff, -e|kapal
+das Flugzeug, -e|pesawat
+die Fahrkarte, -n|tiket kendaraan
+schnell|cepat
+nach (Der Zug fährt nach Berlin.)|ke / menuju`;
 const W=[],CATS=[];let cc="";
 RAW.split("\n").forEach(l=>{if(l[0]=="#"){cc=l.slice(1);CATS.push(cc)}else{const p=l.split("|");W.push({k:W.length,de:p[0],id:p[1],pf:p[2]||"",pr:p[3]||"",c:cc})}});
+const EXR=`Name|Mein Name ist Anna.|Nama saya Anna.
+mein|Das ist mein Bruder.|Ini saudara laki-lakiku.
+dein|Wie ist dein Name?|Siapa namamu?
+Ihr|Wie ist Ihr Vorname?|Siapa nama depan Anda?
+Vorname|Mein Vorname ist Budi.|Nama depanku Budi.
+Nachname|Mein Nachname ist Santoso.|Nama belakangku Santoso.
+buchstabieren|Können Sie das bitte buchstabieren?|Bisakah Anda mengejanya?
+sein|Ich bin Student.|Saya mahasiswa.
+wohnen|Ich wohne in Bandung.|Saya tinggal di Bandung.
+in|Er wohnt in Berlin.|Dia tinggal di Berlin.
+Stadt|Bandung ist eine große Stadt.|Bandung adalah kota besar.
+wie|Wie heißt du?|Siapa namamu?
+wer|Wer ist das?|Siapa itu?
+wo|Wo wohnst du?|Di mana kamu tinggal?
+woher|Woher kommen Sie?|Anda berasal dari mana?
+E-Mail-Adresse|Meine E-Mail-Adresse ist anna@mail.de.|Alamat surelku anna@mail.de.
+Handynummer|Wie ist deine Handynummer?|Berapa nomor HP-mu?
+Telefonnummer|Meine Telefonnummer ist 12345.|Nomor teleponku 12345.
+Deutschland|Ich lerne in Deutschland.|Saya belajar di Jerman.
+Österreich|Wien liegt in Österreich.|Wina ada di Austria.
+Schweiz|Die Schweiz ist schön.|Swiss itu indah.
+Land|Indonesien ist ein Land.|Indonesia adalah sebuah negara.
+kommen|Ich komme aus Indonesien.|Saya berasal dari Indonesia.
+aus|Sie kommt aus Spanien.|Dia berasal dari Spanyol.
+Sprache|Deutsch ist eine Sprache.|Bahasa Jerman adalah sebuah bahasa.
+lernen|Ich lerne Deutsch.|Saya belajar bahasa Jerman.
+sprechen|Er spricht Englisch.|Dia berbicara bahasa Inggris.
+Deutsch|Ich spreche ein bisschen Deutsch.|Saya bisa sedikit bahasa Jerman.
+Zahl|Das ist eine große Zahl.|Itu angka yang besar.
+fragen|Ich frage den Lehrer.|Saya bertanya kepada guru.
+Antwort|Das ist die richtige Antwort.|Itu jawaban yang benar.
+hören|Ich höre Musik.|Saya mendengarkan musik.
+lesen|Er liest ein Buch.|Dia membaca buku.
+machen|Was machst du heute?|Kamu melakukan apa hari ini?
+notieren|Ich notiere die Wörter.|Saya mencatat kata-katanya.
+raten|Rate mal!|Coba tebak!
+sagen|Was sagst du?|Kamu bilang apa?
+sammeln|Wir sammeln Wörter.|Kami mengumpulkan kata.
+schreiben|Ich schreibe eine E-Mail.|Saya menulis surel.
+spielen|Die Kinder spielen Fußball.|Anak-anak bermain sepak bola.
+zuordnen|Ordnen Sie die Wörter zu.|Cocokkan kata-kata itu.
+Partner|Mein Partner heißt Tom.|Pasanganku bernama Tom.
+Person|Das ist eine nette Person.|Dia orang yang baik.
+Text|Lesen Sie den Text.|Bacalah teksnya.
+Wort|Das Wort ist neu.|Kata itu baru.
+Autobahn|Die Autobahn ist lang.|Jalan tolnya panjang.
+Flasche|Ich brauche eine Flasche Wasser.|Saya butuh sebotol air.
+Kindergarten|Das Kind geht in den Kindergarten.|Anak itu pergi ke taman kanak-kanak.
+Koffer|Mein Koffer ist schwer.|Koperku berat.
+Hobby|Mein Hobby ist Musik.|Hobiku musik.
+Buch|Ich lese ein Buch.|Saya membaca buku.
+Café|Wir gehen ins Café.|Kami pergi ke kafe.
+Computer|Der Computer ist neu.|Komputernya baru.
+Verabredung|Ich habe heute eine Verabredung.|Saya ada janji hari ini.
+wann|Wann kommst du?|Kapan kamu datang?
+Freund|Das ist mein Freund.|Ini temanku.
+Leute|Viele Leute sind hier.|Banyak orang di sini.
+Fußball|Er spielt gern Fußball.|Dia suka bermain sepak bola.
+Tennis spielen|Wir spielen am Sonntag Tennis.|Kami bermain tenis hari Minggu.
+joggen|Ich jogge jeden Morgen.|Saya jogging tiap pagi.
+Kino|Wir gehen ins Kino.|Kami pergi ke bioskop.
+Theater|Das Theater ist groß.|Teaternya besar.
+Museum|Das Museum ist interessant.|Museumnya menarik.
+Musik|Ich höre gern Musik.|Saya suka mendengarkan musik.
+Schwimmbad|Das Schwimmbad ist neu.|Kolam renangnya baru.
+schwimmen|Ich schwimme gern.|Saya suka berenang.
+fotografieren|Sie fotografiert gern.|Dia suka memotret.
+Foto|Das Foto ist schön.|Fotonya bagus.
+kochen|Ich koche heute Abend.|Saya memasak malam ini.
+reisen|Wir reisen nach Berlin.|Kami bepergian ke Berlin.
+singen|Sie singt sehr gut.|Dia bernyanyi sangat baik.
+tanzen|Wir tanzen am Samstag.|Kami menari hari Sabtu.
+freihaben|Ich habe morgen frei.|Besok saya libur.
+arbeiten|Ich arbeite in einem Hotel.|Saya bekerja di sebuah hotel.
+bei|Ich arbeite bei Siemens.|Saya bekerja di Siemens.
+Beruf|Mein Beruf ist Lehrer.|Pekerjaanku guru.
+von|Das Buch ist von mir.|Buku itu milik saya.
+Arzt|Der Arzt arbeitet im Krankenhaus.|Dokter itu bekerja di rumah sakit.
+Krankenhaus|Er ist im Krankenhaus.|Dia ada di rumah sakit.
+Friseur|Der Friseur schneidet Haare.|Tukang cukur memotong rambut.
+Handwerkerin|Die Handwerkerin repariert das Haus.|Tukang itu memperbaiki rumah.
+Journalist|Er ist Journalist.|Dia jurnalis.
+Kellnerin|Die Kellnerin bringt das Essen.|Pelayan membawa makanan.
+Koch|Der Koch kocht Suppe.|Koki memasak sup.
+Krankenpfleger|Er ist Krankenpfleger.|Dia perawat.
+Restaurant|Wir essen im Restaurant.|Kami makan di restoran.
+Kollege|Mein Kollege heißt Max.|Rekan kerjaku bernama Max.
+Firma|Ich arbeite in einer Firma.|Saya bekerja di sebuah perusahaan.
+Lehrer|Der Lehrer ist freundlich.|Gurunya ramah.
+Schule|Ich gehe zur Schule.|Saya pergi ke sekolah.
+Kurs|Ich mache einen Deutschkurs.|Saya mengikuti kursus bahasa Jerman.
+Mechanikerin|Sie ist Mechanikerin.|Dia montir.
+Polizist|Der Polizist hilft uns.|Polisi itu membantu kami.
+Studentin|Sie ist Studentin.|Dia mahasiswi.
+studieren|Ich studiere in Bandung.|Saya kuliah di Bandung.
+Universität|Die Universität ist groß.|Universitasnya besar.
+Seminar|Das Seminar beginnt um zehn.|Seminar mulai jam sepuluh.
+Taxi|Wir nehmen ein Taxi.|Kita naik taksi.
+Auto|Das Auto ist neu.|Mobil itu baru.
+fahren|Ich fahre mit dem Bus.|Saya pergi naik bus.
+Verkäuferin|Die Verkäuferin hilft mir.|Penjual itu membantu saya.
+Abend|Am Abend lese ich.|Pada malam hari saya membaca.
+Nachmittag|Am Nachmittag habe ich Unterricht.|Pada sore hari saya ada kelas.
+Moment|Einen Moment bitte.|Tunggu sebentar.
+im Moment|Ich bin im Moment im Büro.|Saat ini saya ada di kantor.
+Stunde|Der Kurs dauert eine Stunde.|Kursnya berlangsung satu jam.
+Tag|Ich arbeite jeden Tag.|Saya bekerja setiap hari.
+Woche|Eine Woche hat sieben Tage.|Seminggu ada tujuh hari.
+pro Woche|Ich lerne zehn Stunden pro Woche.|Saya belajar sepuluh jam per minggu.
+Wochenende|Am Wochenende habe ich frei.|Saat akhir pekan saya libur.
+Wochentag|Der Montag ist ein Wochentag.|Senin adalah hari kerja.
+Jahr|Ein Jahr hat zwölf Monate.|Setahun ada dua belas bulan.
+alt|Mein Auto ist alt.|Mobilku tua.
+Termin|Ich habe einen Termin.|Saya punya janji.
+morgen|Morgen habe ich frei.|Besok saya libur.
+nachts|Nachts schlafe ich.|Pada malam hari saya tidur.
+meistens|Ich koche meistens zu Hause.|Saya biasanya memasak di rumah.
+noch|Ich lerne noch Deutsch.|Saya masih belajar bahasa Jerman.
+Information|Ich brauche eine Information.|Saya butuh informasi.
+Familienname|Mein Familienname ist Wijaya.|Nama keluargaku Wijaya.
+Adresse|Wie ist deine Adresse?|Apa alamatmu?
+Straße|Ich wohne in der Hauptstraße.|Saya tinggal di Jalan Utama.
+Hausnummer|Meine Hausnummer ist zehn.|Nomor rumahku sepuluh.
+Postleitzahl|Die Postleitzahl ist 40115.|Kode posnya 40115.
+Wohnort|Mein Wohnort ist Bandung.|Tempat tinggalku Bandung.
+Geburtsdatum|Wie ist Ihr Geburtsdatum?|Kapan tanggal lahir Anda?
+Geburtsort|Mein Geburtsort ist Jakarta.|Tempat lahirku Jakarta.
+männlich|Männlich oder weiblich?|Laki-laki atau perempuan?
+Formular|Füllen Sie das Formular aus.|Isilah formulirnya.
+ja|Ja das stimmt.|Ya itu benar.
+nein|Nein danke.|Tidak terima kasih.
+Notiz|Ich mache eine Notiz.|Saya membuat catatan.
+Beispiel|Das ist ein Beispiel.|Ini sebuah contoh.
+Schlüssel|Wo ist mein Schlüssel?|Di mana kunciku?
+Wörterbuch|Ich brauche ein Wörterbuch.|Saya butuh kamus.
+Zimmer|Mein Zimmer ist klein.|Kamarku kecil.
+haben|Ich habe einen Bruder.|Saya punya saudara laki-laki.
+passen|Das passt gut.|Itu cocok.
+suchen|Ich suche meinen Schlüssel.|Saya mencari kunciku.
+warten|Ich warte auf den Bus.|Saya menunggu bus.
+alle|Alle sind hier.|Semua ada di sini.
+hier|Ich wohne hier.|Saya tinggal di sini.
+gern|Ich schwimme gern.|Saya suka berenang.
+gehen|Ich gehe nach Hause.|Saya pulang.
+Es geht so.|Wie geht’s? Es geht so.|Apa kabar? Biasa saja.
+leider|Leider habe ich keine Zeit.|Sayang sekali saya tidak ada waktu.
+groß|Die Stadt ist groß.|Kotanya besar.
+lustig|Der Film ist lustig.|Filmnya lucu.
+neu|Ich habe ein neues Handy.|Saya punya ponsel baru.
+super|Das ist super!|Itu hebat!
+toll|Das Konzert war toll.|Konsernya bagus.
+viel|Ich habe viel Arbeit.|Saya punya banyak pekerjaan.
+wirklich|Das ist wirklich gut.|Itu benar-benar bagus.
+Mensch|Der Mensch braucht Wasser.|Manusia butuh air.
+Haus|Das Haus ist groß.|Rumahnya besar.
+Rathaus|Das Rathaus ist alt.|Balai kotanya tua.
+Kirche|Die Kirche ist schön.|Gerejanya indah.
+Turm|Der Turm ist hoch.|Menaranya tinggi.
+Hotel|Das Hotel ist neu.|Hotelnya baru.
+Brücke|Die Brücke ist lang.|Jembatannya panjang.
+Park|Wir gehen in den Park.|Kami pergi ke taman.
+Markt|Ich kaufe auf dem Markt ein.|Saya berbelanja di pasar.
+Bahnhof|Der Bahnhof ist hier.|Stasiunnya di sini.
+Hafen|Das Schiff ist im Hafen.|Kapalnya ada di pelabuhan.
+See|Der See ist schön.|Danaunya indah.
+Fluss|Der Fluss ist lang.|Sungainya panjang.
+Meer|Ich fahre ans Meer.|Saya pergi ke laut.
+sehen|Ich sehe den Turm.|Saya melihat menara itu.
+da|Da ist das Hotel.|Di sana ada hotel.
+interessant|Das Buch ist interessant.|Bukunya menarik.
+schön|Das Wetter ist schön.|Cuacanya bagus.
+Station|Die Station ist da.|Pemberhentiannya di sana.
+Ort|Das ist ein schöner Ort.|Itu tempat yang indah.
+Fahrrad|Ich fahre mit dem Fahrrad.|Saya naik sepeda.
+Bus|Der Bus kommt gleich.|Busnya segera datang.
+Straßenbahn|Die Straßenbahn ist voll.|Tremnya penuh.
+Zug|Der Zug fährt nach Berlin.|Kereta menuju Berlin.
+U-Bahn|Ich nehme die U-Bahn.|Saya naik kereta bawah tanah.
+S-Bahn|Die S-Bahn kommt um acht.|S-Bahn datang jam delapan.
+Schiff|Das Schiff ist groß.|Kapalnya besar.
+Flugzeug|Das Flugzeug ist schnell.|Pesawatnya cepat.
+Fahrkarte|Ich kaufe eine Fahrkarte.|Saya membeli tiket.
+schnell|Der Zug ist schnell.|Keretanya cepat.
+nach|Der Bus fährt nach Bandung.|Bus itu menuju Bandung.`;
+const EX={};EXR.split("\n").forEach(l=>{const p=l.split("|");EX[p[0]]=p});
+const wkey=w=>w.de.split(",")[0].replace(/\(.*?\)/g,"").replace(/^(der|die|das) /,"").trim();
+W.forEach(w=>{const e=EX[wkey(w)];if(e){w.ex=e[1];w.ei=e[2]}});
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
 let S={tab:"card",cat:"",dir:"de",unk:false,known:{}};
@@ -248,12 +537,13 @@ const w=F.d[F.i],pct=(F.i+1)/F.d.length*100;
 let bk=`<div class="big">${esc(back(w))}</div>`;
 if(S.dir=="de"&&F.f&&w.pf)bk+=`<div class="sm">${esc(w.pf)} · ${esc(w.pr)}</div>`;
 if(S.dir=="id"&&F.f&&w.pf)bk+=`<div class="sm">${esc(w.pf)} · ${esc(w.pr)}</div>`;
+if(F.f&&w.ex)bk+=`<div class="sm" style="font-size:15px"><i>${esc(w.ex)}</i><br>${esc(w.ei)}</div>`;
 m.innerHTML=`<div class="sub">Kartu ${F.i+1} / ${F.d.length} ${S.known[w.k]?"· ✅ hafal":""}</div><div class="prog"><i style="width:${pct}%"></i></div>
 <div class="card" id="cd"><div class="big">${esc(F.f?back(w).length?"":"":"")}${F.f?"":esc(front(w))}</div>${F.f?bk:""}<div class="hint">${F.f?"":"ketuk untuk membalik"}</div></div>
-<div class="row"><button class="btn" id="pv">←</button><button class="btn" id="sp">🔊</button><button class="btn" id="sh">🔀 Acak</button><button class="btn" id="nx">→</button></div>
+<div class="row"><button class="btn" id="pv">←</button><button class="btn" id="sp">🔊</button>${w.ex?`<button class="btn" id="sx">🔊 Kalimat</button>`:""}<button class="btn" id="sh">🔀 Acak</button><button class="btn" id="nx">→</button></div>
 <div class="row"><button class="btn no" id="nk">Belum hafal</button><button class="btn ok" id="kn">Hafal ✓</button></div>`;
 $("#cd").onclick=()=>{F.f=!F.f;drawCard()};
-$("#pv").onclick=()=>mv(-1);$("#nx").onclick=()=>mv(1);$("#sp").onclick=()=>say(w.de);
+$("#pv").onclick=()=>mv(-1);$("#nx").onclick=()=>mv(1);$("#sp").onclick=()=>say(w.de);if(w.ex)$("#sx").onclick=()=>say(w.ex);
 $("#sh").onclick=()=>{F.d=shuf(F.d);F.i=0;F.f=false;drawCard()};
 $("#kn").onclick=()=>{S.known[w.k]=1;save();mv(1)};$("#nk").onclick=()=>{delete S.known[w.k];save();mv(1)};
 stat()}
@@ -272,7 +562,7 @@ m.innerHTML=`<div class="sub">Soal ${Q.i+1} / ${Q.qs.length} · Skor ${Q.s}</div
 m.querySelector(".opts").onclick=e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const ok=+b.dataset.k==w.k;
 m.querySelectorAll(".opts button").forEach(x=>{x.disabled=true;if(+x.dataset.k==w.k)x.classList.add("c")});
 if(ok){Q.s++}else{b.classList.add("w");Q.bad.push(w)}
-$("#fb").innerHTML=`<div class="fb ${ok?"c":"w"}">${ok?"Benar! 🎉":"Kurang tepat. Jawaban: "+esc(back(w))}${w.pf?`<br><small>${esc(w.pf)} · ${esc(w.pr)}</small>`:""}</div><div class="row"><button class="btn p" id="nq">Lanjut →</button></div>`;
+$("#fb").innerHTML=`<div class="fb ${ok?"c":"w"}">${ok?"Benar! 🎉":"Kurang tepat. Jawaban: "+esc(back(w))}${w.ex?`<br><small><i>${esc(w.ex)}</i> — ${esc(w.ei)}</small>`:""}${w.pf?`<br><small>${esc(w.pf)} · ${esc(w.pr)}</small>`:""}</div><div class="row"><button class="btn p" id="nq">Lanjut →</button></div>`;
 say(w.de);$("#nq").onclick=()=>{Q.i++;qNext()}}}
 function result(){U.st.q++;U.st.ok+=Q.s;U.st.all+=Q.qs.length;U.st.best=Math.max(U.st.best,Math.round(Q.s/Q.qs.length*100));
 Q.qs.forEach(w=>{if(!Q.bad.includes(w))S.known[w.k]=S.known[w.k]||(Q.mode=="quiz"?0:0)});
@@ -294,8 +584,8 @@ m.innerHTML=`<div class="sub">Soal ${Q.i+1} / ${Q.qs.length} · Skor ${Q.s} · k
 const inp=$("#in");inp.focus();let done=false;
 const check=()=>{if(done){Q.i++;return tNext()}done=true;const v=norm(inp.value);let ok;
 if(S.dir=="id")ok=ans(w).includes(v);else ok=w.id.split(/[\/,]/).map(norm).some(a=>a&&(a==v||(v.length>2&&a.includes(v)&&v.length>=a.length*.6)));
-if(ok)Q.s++;else Q.bad.push(w);inp.disabled=true;
-$("#fb").innerHTML=`<div class="fb ${ok?"c":"w"}">${ok?"Benar! 🎉":"Belum tepat."} Jawaban: <b>${esc(back(w))}</b>${w.pf?`<br><small>${esc(w.pf)} · ${esc(w.pr)}</small>`:""}</div>`;
+if(ok)Q.s++;else Q.bad.push(w);inp.readOnly=true;
+$("#fb").innerHTML=`<div class="fb ${ok?"c":"w"}">${ok?"Benar! 🎉":"Belum tepat."} Jawaban: <b>${esc(back(w))}</b>${w.ex?`<br><small><i>${esc(w.ex)}</i> — ${esc(w.ei)}</small>`:""}${w.pf?`<br><small>${esc(w.pf)} · ${esc(w.pr)}</small>`:""}</div>`;
 $("#ck").textContent="Lanjut →";say(w.de)};
 $("#ck").onclick=check;inp.onkeydown=e=>{if(e.key=="Enter")check()}}
 // LIST
@@ -304,7 +594,7 @@ $("#main").innerHTML=`<input type="search" id="q" class="inp" style="font-size:1
 const draw=()=>{const q=$("#q").value.toLowerCase();let last="";
 $("#tb").innerHTML="<tr><th></th><th>Deutsch</th><th>Arti</th><th>Perfekt / Präteritum</th><th>✓</th></tr>"+W.filter(w=>(!S.cat||w.c==S.cat)&&(!S.unk||!S.known[w.k])&&(!q||(w.de+w.id).toLowerCase().includes(q))).map(w=>{
 let h="";if(!S.cat&&w.c!=last){last=w.c;h=`<tr><td colspan="5"><b>${esc(w.c)}</b></td></tr>`}
-return h+`<tr><td><button class="sp" data-s="${w.k}">🔊</button></td><td class="d">${esc(w.de)}</td><td>${esc(w.id)}</td><td>${esc(w.pf)}${w.pr?" · "+esc(w.pr):""}</td><td class="dot" data-k="${w.k}">${S.known[w.k]?"✅":"⬜"}</td></tr>`}).join("")};
+return h+`<tr><td><button class="sp" data-s="${w.k}">🔊</button></td><td class="d">${esc(w.de)}</td><td>${esc(w.id)}${w.ex?`<br><small style="color:var(--mu)"><i>${esc(w.ex)}</i><br>${esc(w.ei)}</small>`:""}</td><td>${esc(w.pf)}${w.pr?" · "+esc(w.pr):""}</td><td class="dot" data-k="${w.k}">${S.known[w.k]?"✅":"⬜"}</td></tr>`}).join("")};
 draw();$("#q").oninput=draw;
 $("#tb").onclick=e=>{const s=e.target.closest("[data-s]"),k=e.target.closest("[data-k]");
 if(s)say(W[+s.dataset.s].de);if(k){const i=+k.dataset.k;S.known[i]?delete S.known[i]:S.known[i]=1;save();k.textContent=S.known[i]?"✅":"⬜";stat()}}}
